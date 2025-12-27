@@ -1,0 +1,68 @@
+{
+  "mahi@gmail.com": {
+    "name": "Mahi",
+    "phone": "9234567890",
+    "password_hash": "f7e85a55e4ad4c5dbb496c950e8de2746368bda3d96a4c5059bbd1dbdb4d3e52",
+    "salt": "29f2105b224dd8ed9fe9959a11800d43",
+    "balance": 1000.0,
+    "transactions": [
+      {
+        "type": "Deposit",
+        "amount": 1000.0,
+        "datetime": "2025-11-14 23:33:16"
+      }
+    ]
+  },
+  "mudita@gmail.com": {
+    "name": "Mudita Chauhan",
+    "phone": "7873676374",
+    "password_hash": "3e2afe424f77f87502868c1c1e347398502f6b4dfc333356789a57a9963eeabb",
+    "salt": "17be13e06982cfed27de7a078993cb4d",
+    "balance": 1960.0,
+    "transactions": [
+      {
+        "type": "Deposit",
+        "amount": 2000.0,
+        "datetime": "2025-11-14 23:41:08"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 40.0,
+        "datetime": "2025-11-14 23:41:20"
+      }
+    ]
+  },
+  "darshita@gmail.com": {
+    "name": "Darshita Joshi",
+    "phone": "8156883345",
+    "password_hash": "b4629da93e2029af7ae43bfbe21e4c28322f0e1a9ebcf07286d767048c9dd85d",
+    "salt": "b245b67a38f5ad24b2166855b8b7e906",
+    "balance": 1800.0,
+    "transactions": [
+      {
+        "type": "Deposit",
+        "amount": 2500.0,
+        "datetime": "2025-11-14 23:42:12"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 700.0,
+        "datetime": "2025-11-14 23:42:21"
+      }
+    ]
+  },
+  "manya@gmail.com": {
+    "name": "manya",
+    "phone": "8474356743",
+    "password_hash": "a8642861d66d18ba71d6ce1012aa61dae9fd45ed10773fc96049f987a4216f88",
+    "salt": "2b4904b8f826b190fbb18998540a1aae",
+    "balance": 1000.0,
+    "transactions": [
+      {
+        "type": "Deposit",
+        "amount": 1000.0,
+        "datetime": "2025-11-15 10:13:57"
+      }
+    ]
+  }
+}
